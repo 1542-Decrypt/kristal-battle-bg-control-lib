@@ -1,0 +1,14 @@
+{
+    "id": "battle_bg_warp",
+    
+    "version": "v1.0.0",
+    "engineVer": "v0.11.0-dev",
+    
+    "authors": [
+        "decrypt"
+    ],
+	
+    "config": {
+
+	}
+}
