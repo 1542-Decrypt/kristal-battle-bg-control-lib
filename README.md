@@ -13,4 +13,6 @@ Battle Background Control is a [Kristal](https://kristal.cc) library that allows
 >
 > I have put an example in `sprites/example`. By default it either takes the image from the Kristal engine or
 > from your project repository.
+
 Its pretty small but I thought some might find it useful.
+To download the lib, just clone it (for those who dont know 🥀)
