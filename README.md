@@ -10,6 +10,7 @@ Battle Background Control is a [Kristal](https://kristal.cc) library that allows
 > [!WARNING]
 > Your grid image, namely `ui/battle/background` should always be white, otherwise
 > you may get unexpected results from `changeGridColor()`.
+>
 > I have put an example in `sprites/example`. By default it either takes the image from the Kristal engine or
 > from your project repository.
 Its pretty small but I thought some might find it useful.
